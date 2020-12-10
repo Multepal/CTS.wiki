@@ -2,6 +2,12 @@ Welcome to the _Popol Wuj_ CTS wiki!
 
 These are several essential components of our CTS-compliant text.
 
+**Understanding the place of the URN in context of CTS**
+1. The URN base and {_NAMESPACE_} component
+2. The {_WORK_} component
+3. The {_PASSAGE_} component
+4. The components together
+
 **Storage and metadata**
 1. [Directory hierarchy](https://github.com/Multepal/CTS/wiki/Directory-hierarchy)
 2. [Metadata files](https://github.com/Multepal/CTS/wiki/Metadata-files)

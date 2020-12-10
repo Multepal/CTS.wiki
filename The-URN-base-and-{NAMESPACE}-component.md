@@ -7,3 +7,5 @@ What follows is the {_NAMESPACE_} component. This serves as the name of the text
 Thus, our current CTS URN is as follows:
 
 `urn:cts:mayaLit:`
+
+Next: [The {_WORK_} component](https://github.com/Multepal/CTS/wiki/The-%7BWORK%7D-component)

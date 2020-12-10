@@ -1,0 +1,1 @@
+Proper CTS directory hierarchy resembles the structure of the collection URN.

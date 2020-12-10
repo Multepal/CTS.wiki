@@ -2,7 +2,7 @@ Welcome to the _Popol Wuj_ CTS wiki!
 
 These are several essential components of our CTS-compliant text.
 
-**Understanding the place of the URN in context of CTS**
+**Understanding the place of the URN in context of CTS standards**
 1. The URN base and {_NAMESPACE_} component
 2. The {_WORK_} component
 3. The {_PASSAGE_} component

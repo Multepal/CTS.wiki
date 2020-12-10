@@ -4,7 +4,7 @@ These are several essential components of our CTS-compliant text.
 
 **Understanding the place of the URN in context of CTS standards**
 1. [The URN base and {_NAMESPACE_} component](https://github.com/Multepal/CTS/wiki/The-URN-base-and-%7BNAMESPACE%7D-component)
-2. The {_WORK_} component
+2. [The {_WORK_} component](https://github.com/Multepal/CTS/wiki/The-%7BWORK%7D-component)
 3. The {_PASSAGE_} component
 4. The components together
 

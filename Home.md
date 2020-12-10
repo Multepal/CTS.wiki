@@ -3,7 +3,7 @@ Welcome to the _Popol Wuj_ CTS wiki!
 These are several essential components of our CTS-compliant text.
 
 **Storage and metadata**
-1. Directory Hierarchy
+[1. Directory hierarchy](https://github.com/Multepal/CTS/wiki/CTS-directory-hierarchy)
 2. Metadata files
 
 **File formatting**

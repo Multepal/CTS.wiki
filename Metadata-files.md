@@ -1,0 +1,1 @@
+Metadata files catalogue the necessary information for the given level.

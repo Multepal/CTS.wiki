@@ -4,7 +4,7 @@ These are several essential components of our CTS-compliant text.
 
 **Storage and metadata**
 1. [Directory hierarchy](https://github.com/Multepal/CTS/wiki/CTS-directory-hierarchy)
-2. Metadata files
+2. [Metadata files](https://github.com/Multepal/CTS/wiki/Metadata-files)
 
 **File formatting**
 1. TEI Header

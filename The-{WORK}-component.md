@@ -1,3 +1,5 @@
+[Back to Wiki Home](https://github.com/Multepal/CTS/wiki)
+
 The {_WORK_} component consists of four smaller components that organize the text data set by order of specificity: textgroup, work, version, and exemplar. Of these four, only textgroup is mandatory. For our editions of the _Popol Wuj_, we use all except exemplar. For textgroup, we chose `lit----` following our namespace (dashes are placeholders for numbers), such that each textgroup could represent a different region of Mesoamerica. For the _Popol Wuj_, we chose `pw----` for work naming. Finally, version is the name of the XML file that the edition itself is encoded in.
 
 Thus, we are now adding the following to the URN:

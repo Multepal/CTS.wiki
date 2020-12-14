@@ -12,3 +12,5 @@ To extract episode 2, section 10, line 15 of the Colop's poetic K'iche' edition,
 
 *Note that we have made the work subcomponent of {_WORK_} a different value (e.g. `pw0002`) to distinguish between these editions.
 
+Next: [The components together](https://github.com/Multepal/CTS/wiki/The-components-together)
+

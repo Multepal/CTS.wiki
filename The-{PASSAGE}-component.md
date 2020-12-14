@@ -10,4 +10,4 @@ To extract episode 2, section 10, line 15 of the Colop's poetic K'iche' edition,
 
 `urn:cts:mayaLit:lit0001.pw0002.colop-pk:2.10.15`*
 
-***** Note that we have made the work subcomponent of {_WORK_} a different value to distinguish between these editions.
+**\*** Note that we have made the work subcomponent of {_WORK_} a different value to distinguish between these editions.

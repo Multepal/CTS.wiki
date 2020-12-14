@@ -11,8 +11,7 @@ Resulting in a URN of:
 `urn:cts:mayaLit:lit0001.pw0001.popolwuj-quc:`
 
 **Some things to note**
-1) Each main component (e.g. URN base, {_NAMESPACE_}, {_WORK_}, etc.) is separated by a colon, but subcomponents within them are separated by `.` (e.g. `lit0001.pw0001.popolwuj-quc`)
+1. Each main component (e.g. URN base, {_NAMESPACE_}, {_WORK_}, etc.) is separated by a colon, but subcomponents within them are separated by `.` (e.g. `lit0001.pw0001.popolwuj-quc`)
+2. The current standard for the main URN (includes all components minus {_PASSAGE_}) is to leave a colon after the last subcomponent of {_WORK_}.
 
 Next: [The {_PASSSAGE_} component](https://github.com/Multepal/CTS/wiki/The-%7BPASSAGE%7D-component)
-
-2) The current standard for the main URN (includes all components minus {_PASSAGE_}) is to leave a colon after the last subcomponent of {_WORK_}.

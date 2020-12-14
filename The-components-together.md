@@ -1,1 +1,1 @@
-[Back to wiki home](https://github.com/Multepal/CTS/wiki)
+[Back to Wiki Home](https://github.com/Multepal/CTS/wiki)

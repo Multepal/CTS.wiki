@@ -6,7 +6,7 @@ These are several essential components of our CTS-compliant text.
 1. [The URN base and {_NAMESPACE_} component](https://github.com/Multepal/CTS/wiki/The-URN-base-and-%7BNAMESPACE%7D-component)
 2. [The {_WORK_} component](https://github.com/Multepal/CTS/wiki/The-%7BWORK%7D-component)
 3. [The {_PASSAGE_} component](https://github.com/Multepal/CTS/wiki/The-%7BPASSAGE%7D-component)
-4. The components together
+4. [The components together](https://github.com/Multepal/CTS/wiki/The-components-together)
 
 **Storage and metadata**
 1. [Directory hierarchy](https://github.com/Multepal/CTS/wiki/Directory-hierarchy)

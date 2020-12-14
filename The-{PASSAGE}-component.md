@@ -1,0 +1,1 @@
+The {_PASSAGE_} component is how CTS can extract the correct unique passage(s) from the given work.

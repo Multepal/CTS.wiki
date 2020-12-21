@@ -14,7 +14,7 @@ These are several essential components of our CTS-compliant text.
 
 **File formatting**
 1. [TEI Header](https://github.com/Multepal/CTS/wiki/TEI-Header)
-2. Main text
+2. [Main text](https://github.com/Multepal/CTS/wiki/Main-text)
 
 **Testing for compliancy**
 1. Single-file validator

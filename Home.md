@@ -17,5 +17,5 @@ These are several essential components of our CTS-compliant text.
 2. [Main text](https://github.com/Multepal/CTS/wiki/Main-text)
 
 **Testing for compliancy**
-1. Single-file validator
+1. [Single-file validator](https://github.com/Multepal/CTS/wiki/Single-file-validator)
 2. Travis-CI testing

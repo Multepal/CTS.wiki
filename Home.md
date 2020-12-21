@@ -13,7 +13,7 @@ These are several essential components of our CTS-compliant text.
 2. [Metadata files](https://github.com/Multepal/CTS/wiki/Metadata-files)
 
 **File formatting**
-1. TEI Header
+1. [TEI Header](https://github.com/Multepal/CTS/wiki/TEI-Header)
 2. Main text
 
 **Testing for compliancy**

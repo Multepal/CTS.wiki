@@ -18,6 +18,14 @@ In the `<titleStmt>` element, we include the `<title>` of the original text unde
 
 **Encoding Description**
 
-The `<encodingDesc>` element is essential for a text to be CTS-compliant. 
+This discussion of the encoding description will mention hierarchal or tree-like "levels of division." Here it is used to describe the structural divisions of the text. For instance, a text that is encoded with the preservation of paragraphs and lines has those two levels of division. These structural divisions are therefore hierarchal in sense that each paragraph is belongs to a single text, and each line within a paragraph belongs to that paragraph.
+
+The `<encodingDesc>` element is essential for a text to be CTS-compliant. The three main elements used are the `<editorialDesc>` element, and two `<refsDecl>` elements. The `<editorialDesc>` explains any editorial descriptions undertaken in the encoding of the text. There is also a stand alone paragraph element stating that "The following text is encoded in accordance with TEI standards and with the CTS/CITE architecture." 
+
+The first `<refsDecl>` element provides pointer patterns to extract the necessary level of division within the text. It must have an `n` attribute set equal to "CTS". Each level of division will have its own `<cRefPattern>` element. Because our text only divides the text by paragraphs, there will be a single `<cRefPattern>` element. This element must have three attributes. First, an `n` attribute set equal to the name of the division (currently "paragraph" for our text). Secondly, a `matchPattern` attribute set equal to a regular expression that matches the number of divisions used in the extraction. We only use one level of division, so our `<matchPattern>` attribute is set equal to `"(\w+)"` (however, if we were to extract lines as well, this would look like `"(\w+).(\w+)"` ). Finally, a `replacementPattern` attribute set equal to an XPath statement that shows how the text arrives from the root node to a given level of division. To extract paragraphs, this attribute is set equal to `"#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"`. Looking at the XML file containing our text, if you were to find the each of elements after `tei:`, you will see that it arrives at the level of division of paragraphs. At the final `tei:div`, the `[@n='$1']` essentially looks at the `n` attribute of each "paragraph," such that a request for paragraph 5 looks for a `div` at this level with an `n` attribute of 5.
+
+The second `<refsDecl>` element has a single empty `<refState>` element, with a `unit` attribute set equal to the name of the level of division.
+
+**Profile Description**
 
 Next: [Main text](https://github.com/Multepal/CTS/wiki/Main-text)

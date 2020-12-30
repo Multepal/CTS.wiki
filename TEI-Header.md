@@ -34,6 +34,6 @@ The second `<refsDecl>` element has a single empty `<refState>` element, with a 
 
 **Profile Description**
 
-The `<profileDesc>` element uses the `<langUsage>` element, which describe the language of the text, and the `<creation>` element, which contains information about the creation of a text, e.g. phrases describing the origin of the text, e.g. the date and place of its composition.
+The `<profileDesc>` element uses two elements. First, the `<langUsage>` element, which describes the language of the text. This is formatted with the `ident` attribute set equal to the ISO 639 code of the language of the text. Secondly, the `<creation>` element, which contains information about the creation of a text, e.g. phrases describing the origin of the text, e.g. the date and place of its composition.
 
 Next: [Main text](https://github.com/Multepal/CTS/wiki/Main-text)
